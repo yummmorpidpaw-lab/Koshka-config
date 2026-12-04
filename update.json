@@ -1,7 +1,7 @@
 {
-  "version_code": 25,
-  "version_name": "1.1",
-  "apk_url": "https://github.com/yummmorpidpaw-lab/Koshka-config/releases/download/v1.1/Koshka-VPN.apk",
-  "sha256": "be07e9d5363146886a9cd3199407abfb3b0db10e230387b5c94f12a1408643ce",
-  "notes": "Remote config + auto-update"
+  "version_code": 26,
+  "version_name": "1.2",
+  "apk_url": "https://github.com/yummmorpidpaw-lab/Koshka-config/releases/download/v1.2/Koshka-VPN.apk",
+  "sha256": "6099d3254285cbd0a7341b1fab409b638a3a9b4b3ae43dc17f9970bf560a3902",
+  "notes": "Server health checks, auto-switch, Japan server"
 }
