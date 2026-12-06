@@ -1,7 +1,7 @@
 {
-  "version_code": 28,
-  "version_name": "1.4",
-  "apk_url": "https://github.com/yummmorpidpaw-lab/Koshka-config/releases/download/v1.4/Koshka-VPN.apk",
-  "sha256": "4687fb9f83ffa055591d7eac97d506829b82da08ef6c4d47723c30e3528ee289",
-  "notes": "Ping display, Fastest auto server, 5 new servers"
+  "version_code": 29,
+  "version_name": "1.4.1",
+  "apk_url": "https://github.com/yummmorpidpaw-lab/Koshka-config/releases/download/v1.4.1/Koshka-VPN.apk",
+  "sha256": "fc1b985beccadce4c56bc67c84d05666932dda4a9564f0d3f2aab4b3a23ab604",
+  "notes": "Ping now measures real round-trip latency"
 }
