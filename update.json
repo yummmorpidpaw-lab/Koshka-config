@@ -1,7 +1,7 @@
 {
-  "version_code": 31,
-  "version_name": "1.5.0",
-  "apk_url": "https://github.com/yummmorpidpaw-lab/Koshka-config/releases/download/v1.5.0/Koshka-VPN.apk",
-  "sha256": "219e2dc3b80da32a7005e236de0c71d37a1743f7e1e6d3b7921adc1e233ebca1",
-  "notes": "Voltage dark-modern 2D UI: lime ring, 2D cat, server sheet with ping, details and settings tabs"
+  "version_code": 32,
+  "version_name": "1.5.1",
+  "apk_url": "https://github.com/yummmorpidpaw-lab/Koshka-config/releases/download/v1.5.1/Koshka-VPN.apk",
+  "sha256": "fbbefe369c4daf164060ab691e71f8960d107e7a7e513a46731cf3a68c2b4c82",
+  "notes": "Ping accuracy fix (median of 3 warm round trips), AUTO picks the truly fastest server, faster page loads, optional Fast DNS toggle, plain error messages, server sheet fix"
 }
